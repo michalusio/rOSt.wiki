@@ -2,11 +2,8 @@
 
 
 ## About this crate
-Short description of the function of this module.
+This crate houses the different drivers that are used in the rOSt operating system. It is still in early development and more drivers are to come, as well as existing ones being improved and features being added (e.g. loading drivers from disk).
 
 ## Table of Contents
-- [TITLE1](LINK1)
-- [TITLE2](LINK2)
-- [TITLE3](LINK3)
-- ...
-
+- ATA
+- VGA
