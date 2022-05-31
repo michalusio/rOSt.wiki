@@ -22,7 +22,8 @@ The following features are currently implemented:
 The project is still in its early stages and thus subject to many changes which is why this wiki will be often updated and/or outdated.
 
 ## Table of Contents
-- [utils](utils)
+- [rost-lib](Rost-Lib)
+- [Utils](Utils)
 
 ## Thanks
 Special thanks go to the following people:
