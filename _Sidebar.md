@@ -1,4 +1,3 @@
 ## Table of Contents
-
-[Home](Home)
-
+- [Home](Home)
+- [Utils](Utils)
