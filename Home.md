@@ -22,7 +22,10 @@ The following features are currently implemented:
 The project is still in its early stages and thus subject to many changes which is why this wiki will be often updated and/or outdated.
 
 ## Table of Contents
+- [Drivers](Drivers)
+- [Kernel](Kernel)
 - [rost-lib](Rost-Lib)
+- [Src](Src)
 - [Utils](Utils)
 
 ## Thanks
