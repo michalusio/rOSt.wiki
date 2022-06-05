@@ -6,6 +6,9 @@ Inside this crate is the entire implementation of the rOSt kernel. It is still i
 
 ## Table of Contents
 - Interrupts
-- Memory
+- [Memory](Memory)
 - Processes
-- Structures
+- [Structures](Structures)
+
+## [Logger](https://github.com/0xffset/rOSt/blob/main/kernel/src/logger.rs)
+Defines a logger trait that can be implemented by drivers and devices as a common logger interface.
